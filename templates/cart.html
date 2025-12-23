@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart - Shopping Guru</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🛒 Shopping Guru</div>
+    <div class="nav">
+        <a href="/">Home</a>
+    </div>
+</div>
+
+<div style="padding:30px;">
+    <h2>Your Cart</h2>
+
+    {% if cart_items %}
+        <ul>
+            {% for item in cart_items %}
+                <li>{{ item.name }} - ₹{{ item.price }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Total: ₹{{ total }}</h3>
+
+        <a href="/checkout">
+            <button style="padding:10px 15px;">Proceed to Checkout</button>
+        </a>
+
+    {% else %}
+        <p>Cart is empty</p>
+    {% endif %}
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UPI Payment</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🛒 Shopping Guru</div>
+</div>
+
+<div style="padding:30px; text-align:center;">
+    <h2>Scan & Pay (UPI)</h2>
+
+    <p>Scan the QR code using any UPI app</p>
+
+    <!-- ✅ CORRECT IMAGE PATH -->
+    <img src="{{ url_for('static', filename='images/upi_qr.png') }}"
+         alt="UPI QR"
+         style="width:220px; margin:20px;">
+
+    <p><b>UPI ID:</b> shoppingguru@upi</p>
+
+    <a href="/order">
+        <button style="padding:12px 20px;">I Have Paid</button>
+    </a>
+</div>
+
+</body>
+</html>
